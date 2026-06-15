@@ -1,0 +1,26 @@
+{
+  "name": "poshan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Poshan — Ayurvedic nutrition & supplement tracker. Plan your daily nuts, seeds and supplements, see the vitamins/minerals you get, follow Ayurvedic combining + timing guidance, and get intake reminders.",
+  "scripts": {
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "node-notifier": "^10.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^9.2.1",
+    "vite": "^6.4.3"
+  }
+}
